@@ -1,39 +1,34 @@
-# 🌿 YAKAMI-Net MVP: Infraestrutura DePIN para Monitoramento Amazônico
+🌿 YAKAMI-Net MVP: Infraestrutura DePIN para Monitoramento Amazônico
+O protocolo YAKAMI-Net é a camada de liquidação (Settlement Layer) do ecossistema estratégico C4-AMAZON. A solução utiliza Oráculos de Hardware para ancorar dados de telemetria ambiental e de defesa na blockchain, garantindo a "Verdade de Solo" de forma imutável e livre de manipulação.
 
-## 🎯 Sobre o Projeto
-O protocolo **YAKAMI-Net** é a camada de liquidação (*Settlement Layer*) de uma rede de infraestrutura física descentralizada (DePIN). Desenvolvido para o ecossistema estratégico **C4-AMAZON**, o protocolo resolve o problema da dependência de dados externos através de Oráculos de Hardware, garantindo a **"Verdade de Solo"** (*Ground Truth*). Os dados de telemetria ambiental e de defesa são validados e ancorados de forma imutável, livre de censura e manipulação.
+🏗️ Arquitetura do Protocolo (YakamiProtocol.sol)
+O Smart Contract unificado implementa integralmente os requisitos da Fase Avançada:
 
-## 🏗️ Arquitetura do Protocolo (Nível Avançado)
-Este repositório contém o Smart Contract unificado `YakamiProtocol.sol`, que atende integralmente aos requisitos da Fase Avançada, implementando:
-* 🪙 **YakamiToken (ERC-20):** Moeda utilitária (YKM - DataCredit) utilizada para recompensar o tempo de atividade (*uptime*) dos sensores na floresta.
-* 🏷️ **YakamiNFT (ERC-721):** Identidade digital unívoca (YECO) que credencia e atrela cada hardware físico (EcoGateway) à rede.
-* 🔒 **Staking:** Mecanismo onde operadores travam tokens como garantia de compromisso e honestidade na transmissão de dados.
-* ⚖️ **DAO (Governança):** Sistema simplificado de propostas e votação descentralizada, onde o peso do voto é proporcional ao valor em staking.
-* 📡 **Integração com Oráculo:** Consumo de dados via **Chainlink** (Preço ETH/USD na Sepolia) simulando o gatilho de validação ciberfísica.
+🪙 YakamiToken (YKM | ERC-20): Moeda utilitária de recompensa pelo uptime dos sensores na floresta.
 
-## 🌐 Contratos Implantados (Sepolia Testnet)
-*Os contratos foram publicados e verificados na rede pública de testes Sepolia. Consulte os endereços no Etherscan:*
-* **Yakami Token (YKM):** `[COLE_AQUI_O_ENDERECO_DO_TOKEN_ERC20]`
-* **Yakami NFT (YECO):** `[COLE_AQUI_O_ENDERECO_DO_NFT_ERC721]`
-* **Yakami Protocol (Core):** `[COLE_AQUI_O_ENDERECO_DO_PROTOCOLO]`
+🏷️ YakamiNFT (YECO | ERC-721): Identidade digital unívoca que credencia cada hardware físico (ECO Station) à rede.
 
-## 🛡️ Segurança e Padrões
-O código foi desenvolvido na versão `^0.8.20` do Solidity e utiliza as bibliotecas consolidadas da **OpenZeppelin** para garantir segurança de nível industrial:
-* `AccessControl` (RBAC) para hierarquia de permissões (Defesa Nacional vs. Operadores Locais).
-* `ReentrancyGuard` para proteção robusta contra ataques de reentrância nas funções financeiras de staking/unstaking.
-* Auditorias preliminares realizadas com **Slither** e **Mythril**.
+🔒 Staking: Trava de tokens que atua como garantia de compromisso dos operadores na transmissão de dados.
 
-## 💻 Integração Web3
-O repositório inclui o script `yakami_web3.js`, construído com a biblioteca `ethers.js`. Ele demonstra a ponte entre o mundo off-chain e a blockchain, executando de forma programática:
-1.  Criação de Propostas na DAO.
-2.  Interação de Votação autenticada.
-3.  Consulta de estados de execução.
+⚖️ DAO (Governança): Sistema de propostas e votação, com peso de voto proporcional ao valor em staking.
 
-## 🎥 Entregáveis da Residência
-* **Vídeo Demonstrativo:** [COLE_O_LINK_DO_SEU_VIDEO_AQUI]
-* **Relatório Técnico (PDF):** A documentação detalhada (Unidade 1 | Capítulo 5) está disponível mediante solicitação para detalhamento da arquitetura e evidências de deploy.
+📡 Oráculo (Chainlink): Consumo de dados externos simulando o gatilho de validação ciberfísica.
 
----
-*Desenvolvido por **Erick de Araújo Mattos** - CEO YAKAMI TECH | Residência em TIC (Blockchain e Contratos Inteligentes).*
+🌐 Deploy em Testnet (Sepolia)
+Contratos publicados e verificados na rede pública de testes. Consulte no Etherscan:
 
-📍 Endereço do Contrato (Sepolia): 0xFDb2e64A0A7dc3AF3D050538AFa6Cd0B93038967
+Yakami Protocol (Core): 0xFDb2e64A0A7dc3AF3D050538AFa6Cd0B93038967
+
+🛡️ Segurança e Integração Web3
+Padrões de Indústria: Desenvolvido em Solidity ^0.8.20 com bibliotecas OpenZeppelin.
+
+Segurança Avançada: Implementação de ReentrancyGuard para funções financeiras, AccessControl (RBAC) para hierarquia de permissões e auditorias validadas com Slither e Mythril.
+
+Interação Off-chain: Script yakami_web3.js (via ethers.js) demonstrando a execução de propostas na DAO, votações autenticadas e leitura de estados operacionais.
+
+🎥 Entregáveis da Residência
+Vídeo Demonstrativo: https://youtu.be/BWSVWTI6gKk
+
+Relatório Técnico (PDF): Documentação detalhada da Unidade 1 | Capítulo 5 (disponível no repositório).
+
+Desenvolvido por: Erick de Araújo Mattos - CEO YAKAMI TECH | Residência em TIC (Blockchain e Contratos Inteligentes).
